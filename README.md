@@ -1,0 +1,2 @@
+# wikiscraper
+tlumaczenie i scraping
